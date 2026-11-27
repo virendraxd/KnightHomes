@@ -35,6 +35,9 @@ icons:
   out_of_combat: "🛡"                # Shown when player out of combat
   in_combat: "⚔"                    # Shown when player enters combat
   teleport_cooldown: "⛔"           # Used for teleport cooldown
+  shared_homes: "👥"                # Used for shared homes
+  shared_home_name: "☻"             # Used for shared homes name
+  manage_shared_homes: "⚙"        # Used for managing shared homes
 
 # +----------------------------------------------------------------------------------------------+ #
 # |                                           COLORS                                             | #
@@ -58,6 +61,9 @@ colors:
   out_of_combat: "&2"                # Dark Green
   in_combat: "&4"                    # Dark Red
   teleport_cooldown: "&4"            # Dark Red
+  shared_homes: "&f"                 # White
+  shared_home_name: "&6"             # Gold
+  manage_shared_homes: "&7"          # gray
 
 # +----------------------------------------------------------------------------------------------+ #
 # |                                         MISC                                                 | #

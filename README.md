@@ -59,6 +59,10 @@ icons:
   home_deleted: "🗑"                 # Shown when home is deleted
   out_of_combat: "🛡"                # Shown when player out of combat
   in_combat: "⚔"                    # Shown when player enters combat
+  teleport_cooldown: "⛔"           # Used for teleport cooldown
+  shared_homes: "👥"                # Used for shared homes
+  shared_home_name: "☻"             # Used for shared homes name
+  manage_shared_homes: "⚙"        # Used for managing shared homes
 
 # +----------------------------------------------------------------------------------------------+ #
 # |                                           COLORS                                              | #
@@ -80,6 +84,10 @@ colors:
   home_deleted: "&4"                 # Dark Red
   out_of_combat: "&2"                # Dark Green
   in_combat: "&4"                    # Dark Red
+  teleport_cooldown: "&4"            # Dark Red
+  shared_homes: "&f"                 # White
+  shared_home_name: "&6"             # Gold
+  manage_shared_homes: "&7"          # gray
 
 # +----------------------------------------------------------------------------------------------+ #
 # |                                         MISC                                                 | #
@@ -92,14 +100,13 @@ cooldown:
 
 combat-teleport-block: true
 
-default-home-limit: 1  # Unicode icons for different actions. These are shown in messages.
+default-home-limit: 1  # Must be between 1 and 5
 ```
 
 ## Support & Issue
-🐛 If you find a bug or have a suggestion, please open an issue here:
-https://github.com/virendraXD/KnightHomes/issues or 
+🐛 If you find a bug or have a suggestion, discuss here: 
 
-Discord: https://discord.gg/uySRT32aRD
+Discord: https://discord.gg/TxwUKeMA9w
 
 ## 📄 License
 This project is licensed under the MIT License — see the LICENSE file for details.
